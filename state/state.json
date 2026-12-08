@@ -20,14 +20,14 @@
   "2026-12-08T23:01:43+00:00"
  ],
  "last_tick": {
-  "at": "2026-12-08T23:01:43+00:00",
+  "at": "2026-12-08T23:27:35+00:00",
   "post": false,
-  "why": "not enough poll data yet",
+  "why": "min gap (0.4 < 5 h)",
   "window": true,
-  "gap_h": 24.0,
-  "today": 0,
+  "gap_h": 0.4,
+  "today": 1,
   "rate": null,
-  "peak": 963.7
+  "peak": 0
  },
  "manual_posts": [
   {
