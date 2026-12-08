@@ -19,14 +19,14 @@
   "2026-12-07T23:00:14+00:00"
  ],
  "last_tick": {
-  "at": "2026-12-07T23:00:14+00:00",
+  "at": "2026-12-08T01:49:13+00:00",
   "post": false,
-  "why": "min gap (0.1 < 5 h)",
+  "why": "daily cap reached",
   "window": true,
-  "gap_h": 0.1,
-  "today": 1,
-  "rate": null,
-  "peak": 0
+  "gap_h": 2.8,
+  "today": 2,
+  "rate": 963.7,
+  "peak": 963.7
  },
  "manual_posts": [
   {
