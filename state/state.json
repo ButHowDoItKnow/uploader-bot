@@ -21,13 +21,13 @@
   "2026-12-11T13:04:43+00:00"
  ],
  "last_tick": {
-  "at": "2026-12-13T12:21:11+00:00",
+  "at": "2026-12-14T03:42:07+00:00",
   "post": true,
-  "why": "drought: 2/h < 25% of peak 516/h",
+  "why": "fallback: 63 h since last post",
   "window": true,
-  "gap_h": 47.3,
+  "gap_h": 62.6,
   "today": 0,
-  "rate": 1.7,
+  "rate": null,
   "peak": 516.3
  },
  "manual_posts": [
