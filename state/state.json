@@ -21,13 +21,13 @@
   "2026-12-11T13:04:43+00:00"
  ],
  "last_tick": {
-  "at": "2026-12-16T20:58:48+00:00",
+  "at": "2026-12-17T01:45:18+00:00",
   "post": true,
-  "why": "fallback: 128 h since last post",
+  "why": "fallback: 133 h since last post",
   "window": true,
-  "gap_h": 127.9,
+  "gap_h": 132.7,
   "today": 0,
-  "rate": 0.3,
+  "rate": 0.8,
   "peak": 516.3
  },
  "manual_posts": [
