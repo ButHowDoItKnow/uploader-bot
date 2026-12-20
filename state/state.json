@@ -21,11 +21,11 @@
   "2026-12-11T13:04:43+00:00"
  ],
  "last_tick": {
-  "at": "2026-12-19T23:24:30+00:00",
+  "at": "2026-12-20T00:28:40+00:00",
   "post": true,
-  "why": "fallback: 202 h since last post",
+  "why": "fallback: 203 h since last post",
   "window": true,
-  "gap_h": 202.3,
+  "gap_h": 203.4,
   "today": 0,
   "rate": 0.0,
   "peak": 516.3
@@ -125,5 +125,6 @@
    "at": "2026-11-25T07:33:45+00:00",
    "note": "Login Pigeon TRUE RULE #1 (Blender, Blue guy + crab cameo, Mark 1.2x, own SFX); CTV 11-24: 'just go ahead and post it'"
   }
- ]
+ ],
+ "warned_ig": true
 }
